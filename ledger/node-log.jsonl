@@ -24,3 +24,6 @@
 {"ts_utc": "2026-11-28T13:18:03Z", "node": "hark-vm", "line": "live hark-vm shadow lead-lag-cadence · verified receipt 4ff21df1 rc=0 · owner action: none", "refs": "commits e3f6d7b None e756059"}
 {"ts_utc": "2026-11-28T17:18:32Z", "node": "hark-vm", "line": "live hark-vm shadow matrice-validate · verified receipt 49086fba rc=0 · owner action: none", "refs": "commits 48c97c6 None 919bd15"}
 {"ts_utc": "2026-11-28T17:18:32Z", "node": "hark-vm", "line": "live hark-vm shadow temporal-import-smoke · verified receipt 49086fba rc=0 · owner action: none", "refs": "commits 48c97c6 None 919bd15"}
+{"ts_utc": "2026-11-29T08:17:55Z", "node": "hark-vm", "line": "live hark-vm shadow matrice-validate · verified receipt 16be5372 rc=0 · owner action: none", "refs": "commits 1eeb82b 81b65ab 1cfd2dc"}
+{"ts_utc": "2026-11-29T08:17:55Z", "node": "hark-vm", "line": "live hark-vm shadow temporal-import-smoke · verified receipt 16be5372 rc=0 · owner action: none", "refs": "commits 1eeb82b 81b65ab 1cfd2dc"}
+{"ts_utc": "2026-11-29T08:17:55Z", "node": "hark-vm", "line": "live hark-vm shadow lead-lag-cadence · verified receipt 16be5372 rc=0 · owner action: none", "refs": "commits 1eeb82b 81b65ab 1cfd2dc"}
