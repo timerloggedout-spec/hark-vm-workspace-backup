@@ -1348,3 +1348,10 @@
 {"ts_utc": "2026-11-29T14:17:27Z", "job": "clf-doe:bf-1-backfill-methods", "sha": "-", "rc": 0, "tail": "6 rows · ::notice title=run_doe::node=hark-vm gen=21 ran=6 left=0 rows=400 data_sha=8db3eb9", "duration_s": 0}
 {"ts_utc": "2026-11-29T14:17:41Z", "job": "clf-doe:tier1-classifiers-steward", "sha": "-", "rc": 0, "tail": "12 rows · ::notice title=run_doe::node=hark-vm gen=21 ran=12 left=0 rows=71 data_sha=8db3eb9", "duration_s": 0}
 {"ts_utc": "2026-11-29T14:18:02Z", "job": "clf-doe:live-2-prlane-tuning", "sha": "-", "rc": 0, "tail": "12 rows · ::notice title=run_doe::node=hark-vm gen=21 ran=12 left=0 rows=945 data_sha=eee7d62", "duration_s": 0}
+{"ts_utc": "2026-11-29T16:15:51Z", "epoch": 1795968951, "job": "matrice-validate", "sha": "c148fd7b", "rc": 0, "tail": "# validate: 122 concepts · 170 labels · 14 mappings · 0 problem(s)", "duration_s": 0.1}
+{"ts_utc": "2026-11-29T16:15:51Z", "epoch": 1795968951, "job": "temporal-import-smoke", "sha": "c148fd7b", "rc": 0, "tail": "OK", "duration_s": 0.3}
+{"ts_utc": "2026-11-29T16:16:17Z", "epoch": 1795968977, "job": "lead-lag-cadence", "sha": "c148fd7b", "rc": 0, "tail": "}", "duration_s": 26.4}
+{"ts_utc": "2026-11-29T16:17:23Z", "job": "clf-doe:tier1-classifiers-steward", "sha": "-", "rc": 0, "tail": "12 rows · ::notice title=run_doe::node=hark-vm gen=21 ran=12 left=0 rows=71 data_sha=c148fd7", "duration_s": 0}
+{"ts_utc": "2026-11-29T16:17:44Z", "job": "clf-doe:live-2-prlane-tuning", "sha": "-", "rc": 0, "tail": "12 rows · ::notice title=run_doe::node=hark-vm gen=21 ran=12 left=0 rows=945 data_sha=c148fd7", "duration_s": 0}
+{"ts_utc": "2026-11-29T16:17:47Z", "job": "clf-doe:nc-1-notation-compliance", "sha": "-", "rc": 0, "tail": "0 rows · ::notice title=run_doe::node=hark-vm gen=18 ran=0 left=0 rows=50 data_sha=58cf7cf", "duration_s": 0}
+{"ts_utc": "2026-11-29T16:17:56Z", "job": "clf-doe:bf-1-backfill-methods", "sha": "-", "rc": 0, "tail": "6 rows · ::notice title=run_doe::node=hark-vm gen=21 ran=6 left=0 rows=400 data_sha=c148fd7", "duration_s": 0}
