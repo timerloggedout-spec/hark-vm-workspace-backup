@@ -33,3 +33,5 @@
 {"ts_utc": "2026-11-29T18:23:15Z", "node": "hark-vm", "line": "degraded hark-vm shadow temporal-import-smoke · verified receipt 1ddd5b13 rc=1 · owner action: none", "refs": "commits 0524bc4 None a2a19bf"}
 {"ts_utc": "2026-11-30T00:16:46Z", "node": "hark-vm", "line": "degraded hark-vm shadow matrice-validate · verified receipt cd4093c rc=2 · owner action: none", "refs": "commits 3d1ccee None 13c4971"}
 {"ts_utc": "2026-11-30T00:16:46Z", "node": "hark-vm", "line": "degraded hark-vm shadow temporal-import-smoke · verified receipt cd4093c rc=1 · owner action: none", "refs": "commits 3d1ccee None 13c4971"}
+{"ts_utc": "2026-11-30T01:17:45Z", "node": "hark-vm", "line": "live hark-vm shadow matrice-validate · verified receipt b4574d05 rc=0 · owner action: none", "refs": "commits bb3bf0e None 49449c7"}
+{"ts_utc": "2026-11-30T01:17:45Z", "node": "hark-vm", "line": "live hark-vm shadow temporal-import-smoke · verified receipt b4574d05 rc=0 · owner action: none", "refs": "commits bb3bf0e None 49449c7"}
