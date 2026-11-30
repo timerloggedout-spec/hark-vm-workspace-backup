@@ -1416,3 +1416,9 @@
 {"ts_utc": "2026-11-30T03:15:43Z", "job": "clf-doe:tier1-classifiers-steward", "sha": "-", "rc": 0, "tail": "12 rows · ::notice title=run_doe::node=hark-vm gen=22 ran=12 left=0 rows=71 data_sha=2228e61", "duration_s": 0}
 {"ts_utc": "2026-11-30T03:16:34Z", "job": "clf-doe:live-2-prlane-tuning", "sha": "-", "rc": 0, "tail": "12 rows · ::notice title=run_doe::node=hark-vm gen=22 ran=12 left=0 rows=945 data_sha=2228e61", "duration_s": 0}
 {"ts_utc": "2026-11-30T03:16:36Z", "job": "clf-doe:nc-1-notation-compliance", "sha": "-", "rc": 0, "tail": "0 rows · ::notice title=run_doe::node=hark-vm gen=18 ran=0 left=0 rows=50 data_sha=58cf7cf", "duration_s": 0}
+{"ts_utc": "2026-11-30T04:18:34Z", "epoch": 1796012314, "job": "matrice-validate", "sha": "3234f3c2", "rc": 2, "tail": "python3: can't open file '/workspace/work/hark-vm-node/scripts/linguist/matrice_search.py': [Errno 2] No such file or directory", "duration_s": 0.0}
+{"ts_utc": "2026-11-30T04:18:34Z", "epoch": 1796012314, "job": "temporal-import-smoke", "sha": "3234f3c2", "rc": 1, "tail": "FAILED (errors=1)", "duration_s": 0.1}
+{"ts_utc": "2026-11-30T04:19:12Z", "job": "clf-doe:tier1-classifiers-steward", "sha": "-", "rc": 0, "tail": "0 rows · ::notice title=run_doe::node=hark-vm gen=22 ran=0 left=0 rows=71 data_sha=60bd535", "duration_s": 0}
+{"ts_utc": "2026-11-30T04:20:00Z", "job": "clf-doe:live-2-prlane-tuning", "sha": "-", "rc": 0, "tail": "12 rows · ::notice title=run_doe::node=hark-vm gen=22 ran=12 left=0 rows=945 data_sha=60bd535", "duration_s": 0}
+{"ts_utc": "2026-11-30T04:20:03Z", "job": "clf-doe:nc-1-notation-compliance", "sha": "-", "rc": 0, "tail": "0 rows · ::notice title=run_doe::node=hark-vm gen=18 ran=0 left=0 rows=50 data_sha=58cf7cf", "duration_s": 0}
+{"ts_utc": "2026-11-30T04:20:36Z", "job": "clf-doe:bf-1-backfill-methods", "sha": "-", "rc": 0, "tail": "12 rows · ::notice title=run_doe::node=hark-vm gen=22 ran=12 left=0 rows=400 data_sha=a7ba196", "duration_s": 0}
