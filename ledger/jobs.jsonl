@@ -1466,3 +1466,10 @@
 {"ts_utc": "2026-12-17T14:21:16Z", "job": "clf-doe:bf-1-backfill-methods", "sha": "-", "rc": 0, "tail": "0 rows · ::notice title=run_doe::node=hark-vm gen=46 ran=0 left=0 rows=400 data_sha=e3a67d9", "duration_s": 0}
 {"ts_utc": "2026-12-17T14:21:20Z", "job": "clf-doe:tier1-classifiers-steward", "sha": "-", "rc": 0, "tail": "0 rows · ::notice title=run_doe::node=hark-vm gen=47 ran=0 left=0 rows=71 data_sha=543871c", "duration_s": 0}
 {"ts_utc": "2026-12-17T14:21:23Z", "job": "clf-doe:live-2-prlane-tuning", "sha": "-", "rc": 0, "tail": "0 rows · ::notice title=run_doe::node=hark-vm gen=47 ran=0 left=0 rows=945 data_sha=543871c", "duration_s": 0}
+{"ts_utc": "2026-12-17T15:24:02Z", "epoch": 1797521042, "job": "matrice-validate", "sha": "45bcd0fc", "rc": 0, "tail": "# validate: 128 concepts · 176 labels · 14 mappings · 0 problem(s)", "duration_s": 0.1}
+{"ts_utc": "2026-12-17T15:24:02Z", "epoch": 1797521042, "job": "temporal-import-smoke", "sha": "45bcd0fc", "rc": 0, "tail": "OK", "duration_s": 0.2}
+{"ts_utc": "2026-12-17T15:24:26Z", "epoch": 1797521066, "job": "lead-lag-cadence", "sha": "45bcd0fc", "rc": 0, "tail": "}", "duration_s": 23.6}
+{"ts_utc": "2026-12-17T15:24:29Z", "job": "clf-doe:bf-1-backfill-methods", "sha": "-", "rc": 0, "tail": "0 rows · ::notice title=run_doe::node=hark-vm gen=46 ran=0 left=0 rows=400 data_sha=e3a67d9", "duration_s": 0}
+{"ts_utc": "2026-12-17T15:24:35Z", "job": "clf-doe:tier1-classifiers-steward", "sha": "-", "rc": 0, "tail": "1 rows · ::notice title=run_doe::node=hark-vm gen=47 ran=1 left=0 rows=71 data_sha=8947d5f", "duration_s": 0}
+{"ts_utc": "2026-12-17T15:25:44Z", "job": "clf-doe:live-2-prlane-tuning", "sha": "-", "rc": 0, "tail": "2 rows · ::notice title=run_doe::node=hark-vm gen=47 ran=2 left=0 rows=945 data_sha=267e508", "duration_s": 0}
+{"ts_utc": "2026-12-17T15:25:47Z", "job": "clf-doe:nc-1-notation-compliance", "sha": "-", "rc": 0, "tail": "0 rows · ::notice title=run_doe::node=hark-vm gen=18 ran=0 left=0 rows=50 data_sha=58cf7cf", "duration_s": 0}
