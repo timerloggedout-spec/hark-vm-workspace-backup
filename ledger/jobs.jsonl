@@ -1522,3 +1522,9 @@
 {"ts_utc": "2026-12-17T23:15:45Z", "job": "clf-doe:tier1-classifiers-steward", "sha": "-", "rc": 0, "tail": "0 rows · ::notice title=run_doe::node=hark-vm gen=48 ran=0 left=0 rows=71 data_sha=80cc9e8", "duration_s": 0}
 {"ts_utc": "2026-12-17T23:15:48Z", "job": "clf-doe:live-2-prlane-tuning", "sha": "-", "rc": 0, "tail": "0 rows · ::notice title=run_doe::node=hark-vm gen=48 ran=0 left=0 rows=945 data_sha=80cc9e8", "duration_s": 0}
 {"ts_utc": "2026-12-17T23:15:50Z", "job": "clf-doe:nc-1-notation-compliance", "sha": "-", "rc": 0, "tail": "0 rows · ::notice title=run_doe::node=hark-vm gen=18 ran=0 left=0 rows=50 data_sha=58cf7cf", "duration_s": 0}
+{"ts_utc": "2026-12-18T00:15:52Z", "epoch": 1797552952, "job": "matrice-validate", "sha": "aaece12c", "rc": 0, "tail": "# validate: 128 concepts · 176 labels · 14 mappings · 0 problem(s)", "duration_s": 0.1}
+{"ts_utc": "2026-12-18T00:15:52Z", "epoch": 1797552952, "job": "temporal-import-smoke", "sha": "aaece12c", "rc": 0, "tail": "OK", "duration_s": 0.2}
+{"ts_utc": "2026-12-18T00:15:54Z", "job": "clf-doe:tier1-classifiers-steward", "sha": "-", "rc": 0, "tail": "0 rows · ::notice title=run_doe::node=hark-vm gen=48 ran=0 left=0 rows=71 data_sha=4f8e30e", "duration_s": 0}
+{"ts_utc": "2026-12-18T00:16:02Z", "job": "clf-doe:live-2-prlane-tuning", "sha": "-", "rc": 0, "tail": "2 rows · ::notice title=run_doe::node=hark-vm gen=48 ran=2 left=0 rows=945 data_sha=4f8e30e", "duration_s": 0}
+{"ts_utc": "2026-12-18T00:16:04Z", "job": "clf-doe:nc-1-notation-compliance", "sha": "-", "rc": 0, "tail": "0 rows · ::notice title=run_doe::node=hark-vm gen=18 ran=0 left=0 rows=50 data_sha=58cf7cf", "duration_s": 0}
+{"ts_utc": "2026-12-18T00:16:07Z", "job": "clf-doe:bf-1-backfill-methods", "sha": "-", "rc": 0, "tail": "0 rows · ::notice title=run_doe::node=hark-vm gen=46 ran=0 left=0 rows=400 data_sha=e3a67d9", "duration_s": 0}
