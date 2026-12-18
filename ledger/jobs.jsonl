@@ -1638,3 +1638,10 @@
 {"ts_utc": "2026-12-18T18:18:41Z", "job": "clf-doe:bf-1-backfill-methods", "sha": "-", "rc": 0, "tail": "0 rows · ::notice title=run_doe::node=hark-vm gen=46 ran=0 left=0 rows=400 data_sha=e3a67d9", "duration_s": 0}
 {"ts_utc": "2026-12-18T18:18:49Z", "job": "clf-doe:tier1-classifiers-steward", "sha": "-", "rc": 0, "tail": "3 rows ·   warnings.warn(", "duration_s": 0}
 {"ts_utc": "2026-12-18T18:18:57Z", "job": "clf-doe:live-2-prlane-tuning", "sha": "-", "rc": 0, "tail": "3 rows · ::notice title=run_doe::node=hark-vm gen=50 ran=3 left=0 rows=945 data_sha=4301718", "duration_s": 0}
+{"ts_utc": "2026-12-18T19:17:22Z", "epoch": 1797621442, "job": "matrice-validate", "sha": "825e4bc9", "rc": 0, "tail": "# validate: 128 concepts · 176 labels · 14 mappings · 0 problem(s)", "duration_s": 0.1}
+{"ts_utc": "2026-12-18T19:17:22Z", "epoch": 1797621442, "job": "temporal-import-smoke", "sha": "825e4bc9", "rc": 0, "tail": "OK", "duration_s": 0.3}
+{"ts_utc": "2026-12-18T19:17:45Z", "epoch": 1797621465, "job": "lead-lag-cadence", "sha": "825e4bc9", "rc": 0, "tail": "}", "duration_s": 23.1}
+{"ts_utc": "2026-12-18T19:18:46Z", "job": "clf-doe:bf-1-backfill-methods", "sha": "-", "rc": 0, "tail": "0 rows · ::notice title=run_doe::node=hark-vm gen=46 ran=0 left=0 rows=400 data_sha=e3a67d9", "duration_s": 0}
+{"ts_utc": "2026-12-18T19:21:07Z", "job": "clf-doe:tier1-classifiers-steward", "sha": "-", "rc": 0, "tail": "3 rows ·   warnings.warn(", "duration_s": 0}
+{"ts_utc": "2026-12-18T19:21:16Z", "job": "clf-doe:live-2-prlane-tuning", "sha": "-", "rc": 0, "tail": "3 rows · ::notice title=run_doe::node=hark-vm gen=50 ran=3 left=0 rows=945 data_sha=ed21a4c", "duration_s": 0}
+{"ts_utc": "2026-12-18T19:21:19Z", "job": "clf-doe:nc-1-notation-compliance", "sha": "-", "rc": 0, "tail": "0 rows · ::notice title=run_doe::node=hark-vm gen=18 ran=0 left=0 rows=50 data_sha=58cf7cf", "duration_s": 0}
