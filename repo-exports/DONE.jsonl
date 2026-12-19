@@ -211,3 +211,7 @@
 {"id": "clf-bf-1-backfill-methods-20261218T215829Z", "ts_utc": "2026-12-18T22:18:33Z", "node": "hark-vm", "status": "done", "receipt": "0 rows · ::notice title=run_doe::node=hark-vm gen=46 ran=0 left=0 rows=400 data_sha=e3a67d9"}
 {"id": "clf-tier1-classifiers-steward-20261218T215910Z", "ts_utc": "2026-12-18T22:18:39Z", "node": "hark-vm", "status": "done", "receipt": "2 rows ·   warnings.warn("}
 {"id": "clf-nc-1-notation-compliance-20261218T220046Z", "ts_utc": "2026-12-18T22:18:42Z", "node": "hark-vm", "status": "done", "receipt": "0 rows · ::notice title=run_doe::node=hark-vm gen=18 ran=0 left=0 rows=50 data_sha=58cf7cf"}
+{"id": "clf-live-2-prlane-tuning-20261219T051011Z", "ts_utc": "2026-12-19T05:16:44Z", "node": "hark-vm", "status": "done", "receipt": "3 rows · ::notice title=run_doe::node=hark-vm gen=52 ran=3 left=0 rows=945 data_sha=cc832b0"}
+{"id": "clf-bf-1-backfill-methods-20261219T051035Z", "ts_utc": "2026-12-19T05:16:47Z", "node": "hark-vm", "status": "done", "receipt": "0 rows · ::notice title=run_doe::node=hark-vm gen=46 ran=0 left=0 rows=400 data_sha=e3a67d9"}
+{"id": "clf-tier1-classifiers-steward-20261219T051250Z", "ts_utc": "2026-12-19T05:16:50Z", "node": "hark-vm", "status": "done", "receipt": "0 rows · ::notice title=run_doe::node=hark-vm gen=51 ran=0 left=0 rows=71 data_sha=ab77e46"}
+{"id": "clf-nc-1-notation-compliance-20261219T051539Z", "ts_utc": "2026-12-19T05:16:53Z", "node": "hark-vm", "status": "done", "receipt": "0 rows · ::notice title=run_doe::node=hark-vm gen=18 ran=0 left=0 rows=50 data_sha=58cf7cf"}
