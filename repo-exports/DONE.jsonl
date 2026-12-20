@@ -234,3 +234,4 @@
 {"id": "clf-live-2-prlane-tuning-20261220T121322Z", "ts_utc": "2026-12-20T12:18:50Z", "node": "hark-vm", "status": "done", "receipt": "2 rows · ::notice title=run_doe::node=hark-vm gen=57 ran=2 left=0 rows=945 data_sha=1017a7a"}
 {"id": "clf-bf-1-backfill-methods-20261220T121429Z", "ts_utc": "2026-12-20T12:18:54Z", "node": "hark-vm", "status": "done", "receipt": "0 rows · ::notice title=run_doe::node=hark-vm gen=46 ran=0 left=0 rows=400 data_sha=e3a67d9"}
 {"id": "clf-tier1-classifiers-steward-20261220T121711Z", "ts_utc": "2026-12-20T12:18:57Z", "node": "hark-vm", "status": "done", "receipt": "0 rows · ::notice title=run_doe::node=hark-vm gen=51 ran=0 left=0 rows=71 data_sha=ab77e46"}
+{"id": "clf-nc-1-notation-compliance-20261220T122034Z", "ts_utc": "2026-12-20T13:19:59Z", "node": "hark-vm", "status": "done", "receipt": "0 rows · ::notice title=run_doe::node=hark-vm gen=18 ran=0 left=0 rows=50 data_sha=58cf7cf"}
