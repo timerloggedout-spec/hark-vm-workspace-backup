@@ -2211,3 +2211,9 @@
 {"ts_utc": "2026-12-22T16:19:01Z", "job": "clf-doe:live-2-prlane-tuning", "sha": "-", "rc": 0, "tail": "2 rows · ::notice title=run_doe::node=hark-vm gen=63 ran=2 left=0 rows=945 data_sha=a06bad2", "duration_s": 0}
 {"ts_utc": "2026-12-22T16:19:04Z", "job": "clf-doe:nc-1-notation-compliance", "sha": "-", "rc": 0, "tail": "0 rows · ::notice title=run_doe::node=hark-vm gen=18 ran=0 left=0 rows=50 data_sha=58cf7cf", "duration_s": 0}
 {"ts_utc": "2026-12-22T16:19:07Z", "job": "clf-doe:bf-1-backfill-methods", "sha": "-", "rc": 0, "tail": "0 rows · ::notice title=run_doe::node=hark-vm gen=46 ran=0 left=0 rows=400 data_sha=e3a67d9", "duration_s": 0}
+{"ts_utc": "2026-12-22T17:18:23Z", "epoch": 1797959903, "job": "matrice-validate", "sha": "b7acb502", "rc": 0, "tail": "# validate: 128 concepts · 176 labels · 14 mappings · 0 problem(s)", "duration_s": 0.1}
+{"ts_utc": "2026-12-22T17:18:24Z", "epoch": 1797959904, "job": "temporal-import-smoke", "sha": "b7acb502", "rc": 0, "tail": "OK", "duration_s": 0.2}
+{"ts_utc": "2026-12-22T17:19:22Z", "job": "clf-doe:live-2-prlane-tuning", "sha": "-", "rc": 0, "tail": "2 rows · ::notice title=run_doe::node=hark-vm gen=63 ran=2 left=0 rows=945 data_sha=b7acb50", "duration_s": 0}
+{"ts_utc": "2026-12-22T17:19:25Z", "job": "clf-doe:nc-1-notation-compliance", "sha": "-", "rc": 0, "tail": "0 rows · ::notice title=run_doe::node=hark-vm gen=18 ran=0 left=0 rows=50 data_sha=58cf7cf", "duration_s": 0}
+{"ts_utc": "2026-12-22T17:19:28Z", "job": "clf-doe:bf-1-backfill-methods", "sha": "-", "rc": 0, "tail": "0 rows · ::notice title=run_doe::node=hark-vm gen=46 ran=0 left=0 rows=400 data_sha=e3a67d9", "duration_s": 0}
+{"ts_utc": "2026-12-22T17:19:31Z", "job": "clf-doe:tier1-classifiers-steward", "sha": "-", "rc": 0, "tail": "0 rows · ::notice title=run_doe::node=hark-vm gen=51 ran=0 left=0 rows=71 data_sha=ab77e46", "duration_s": 0}
