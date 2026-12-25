@@ -40,3 +40,4 @@
 {"ts_utc": "2026-11-30T04:25:40Z", "node": "hark-vm", "line": "live hark-vm shadow matrice-validate · verified receipt ba465dff rc=0 · owner action: none", "refs": "commits 1162a76 None f3c85fc"}
 {"ts_utc": "2026-11-30T04:25:40Z", "node": "hark-vm", "line": "live hark-vm shadow temporal-import-smoke · verified receipt ba465dff rc=0 · owner action: none", "refs": "commits 1162a76 None f3c85fc"}
 {"ts_utc": "2026-12-21T15:27:45Z", "node": "hark-vm", "line": "blocked hark-vm node pass · RuntimeError: Error: HTTP 409; the response above says why.\n · owner action: none", "refs": ""}
+{"ts_utc": "2026-12-25T06:21:56Z", "node": "hark-vm", "line": "degraded hark-vm request clf-tier1-classifiers-steward-20261225T055939Z · failed · rc=1 TimeoutError: The read operation timed out · owner action: none", "refs": "commits e60fc12 e59deaa 251658f"}
