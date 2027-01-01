@@ -592,3 +592,4 @@
 {"ts_utc": "2027-01-01T19:20:39Z", "node": "hark-vm", "cpu": 2, "status": "live", "drained": 0, "refs": 1}
 {"ts_utc": "2027-01-01T20:19:54Z", "node": "hark-vm", "cpu": 2, "status": "live", "drained": 4, "refs": 1}
 {"ts_utc": "2027-01-01T21:18:51Z", "node": "hark-vm", "cpu": 2, "status": "live", "drained": 0, "refs": 1}
+{"ts_utc": "2027-01-01T22:19:03Z", "node": "hark-vm", "cpu": 2, "status": "live", "drained": 0, "refs": 1}
